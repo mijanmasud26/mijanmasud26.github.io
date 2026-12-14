@@ -6,7 +6,7 @@
 <title>Mijan Uddin Masud | Political Science Student, Journalist and Researcher</title>
 <meta name="description" content="Portfolio of Mijan Uddin Masud, a Political Science student at Jagannath University, Dhaka, working as a journalist and emerging researcher on democracy, youth political participation and governance in Bangladesh and South Asia.">
 <meta name="author" content="Mijan Uddin Masud">
-<meta name="theme-color" content="#183D32">
+<meta name="theme-color" content="#0a0e1a">
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Mijan Uddin Masud | Political Science Student, Journalist and Researcher">
 <meta property="og:description" content="Journalism, research and academic profile of Mijan Uddin Masud, Jagannath University, Dhaka.">
@@ -14,142 +14,90 @@
 <link rel="canonical" href="https://mijanmasud26.github.io/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700&family=Noto+Serif+Bengali:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Mijan Uddin Masud","jobTitle":"Journalist and Political Science student","alumniOf":{"@type":"CollegeOrUniversity","name":"Jagannath University","address":"Dhaka, Bangladesh"},"nationality":"Bangladeshi","sameAs":["https://bd.linkedin.com/in/mijan-uddin-masud-256982299","https://www.researchgate.net/profile/Mijan-Uddin-Masud","https://www.facebook.com/Mummijanuddinmasud","https://orcid.org/0009-0004-1921-5631"],"knowsAbout":["Political science","Journalism","Bangladeshi politics","South Asian politics","Youth political participation","Democracy and governance"]}
 </script>
 <style>
-/* ---------- Design tokens ---------- */
-:root{
-  --green:#183D32; --green-2:#24523f; --cream:#F5F0E6; --cream-2:#ece5d6; --paper:#fbf8f1;
-  --ink:#202020; --muted:#55584f; --terra:#C96B3B; --terra-ink:#A24D26; --line:#d9d1bf;
-  --serif:"Newsreader",Georgia,"Times New Roman",serif;
-  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
-  --rail:17rem; --max:46rem;
-}
+:root{--bg:#0a0e1a;--glass:rgba(255,255,255,.055);--line:rgba(255,255,255,.13);--ink:#e9ecf5;--muted:#a3abc4;--amber:#f6b95c;--mint:#7ee0c8;--display:"Bricolage Grotesque",system-ui,sans-serif;--serif:"Source Serif 4","Noto Serif Bengali",Georgia,serif}
+[hidden]{display:none!important}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:5rem}
-body{margin:0;background:var(--cream);color:var(--ink);font:1.125rem/1.7 var(--serif);-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:5.5rem}
+body{margin:0;color:var(--ink);font:1.07rem/1.7 var(--serif);background:radial-gradient(1100px 640px at 85% -8%,#1c2a5c 0,transparent 60%) fixed,radial-gradient(900px 620px at -10% 45%,#0f3a40 0,transparent 55%) fixed,var(--bg)}
 img{max-width:100%;display:block}
-a{color:var(--terra-ink);text-underline-offset:.2em;text-decoration-thickness:1px}
-a:hover{color:var(--green)}
-:focus-visible{outline:3px solid var(--terra);outline-offset:3px;border-radius:2px}
-.skip{position:absolute;left:-999px;top:0;background:var(--green);color:var(--cream);padding:.7rem 1rem;z-index:100}
-.skip:focus{left:0}
-h1,h2,h3{font-weight:500;line-height:1.15;margin:0;color:var(--green);letter-spacing:-.01em}
-p{margin:0 0 1.1em;max-width:62ch}
-ul{margin:0;padding:0;list-style:none}
-.sans{font-family:var(--sans)}
-
-/* ---------- Layout: fixed rail + reading column ---------- */
-.rail{position:fixed;inset:0 auto 0 0;width:var(--rail);background:var(--green);color:var(--cream);padding:2.2rem 1.8rem;display:flex;flex-direction:column;justify-content:space-between;z-index:30}
-.rail a{color:var(--cream);text-decoration:none}
-.brand{font-size:1.35rem;line-height:1.2;font-weight:500;display:block}
-.brand small{display:block;font:400 .85rem/1.5 var(--sans);color:#c9d3cc;margin-top:.5rem}
-.nav{margin-top:2.2rem;font:500 .92rem/1 var(--sans)}
-.nav a{display:block;padding:.62rem 0 .62rem 1rem;border-left:2px solid rgba(245,240,230,.2);color:#d6ded8;transition:color .2s,border-color .2s,padding .2s}
-.nav a:hover{color:#fff}
-.nav a[aria-current="true"]{color:#fff;border-color:var(--terra);padding-left:1.25rem}
-.rail-foot{font:.82rem/1.5 var(--sans);color:#c9d3cc}
-main{margin-left:var(--rail)}
-section{padding:5.5rem clamp(1.4rem,5vw,4.5rem);border-top:1px solid var(--line)}
-section:first-child{border-top:0}
-.wrap{max-width:var(--max)}
-.wide{max-width:60rem}
-h2{font-size:clamp(2rem,4vw,2.7rem);margin-bottom:2.2rem;padding-bottom:1rem;position:relative}
-h2::after{content:"";position:absolute;left:0;bottom:0;width:3.2rem;height:3px;background:var(--terra)}
-h3{font-size:1.3rem;margin-bottom:.35rem}
-.lead{font-size:1.3rem;line-height:1.6;color:var(--ink)}
-.meta{font:400 .9rem/1.5 var(--sans);color:var(--muted)}
-
-/* ---------- Mobile top bar ---------- */
-.topbar{display:none}
-@media(max-width:1000px){
-  .topbar{display:flex;position:fixed;inset:0 0 auto 0;height:3.6rem;background:var(--green);color:var(--cream);align-items:center;justify-content:space-between;padding:0 1.1rem;z-index:40;font-size:1.05rem}
-  .topbar button{font:500 .9rem var(--sans);background:none;border:1px solid rgba(245,240,230,.5);color:var(--cream);padding:.45rem .9rem;border-radius:2rem;cursor:pointer}
-  .rail{transform:translateX(-100%);transition:transform .3s ease;width:min(20rem,86vw);padding-top:5rem}
-  .rail.open{transform:none}
-  main{margin-left:0;padding-top:3.6rem}
-  section{padding-top:4rem;padding-bottom:4rem}
-  html{scroll-padding-top:4.2rem}
-}
-
-/* ---------- Buttons ---------- */
-.btn{display:inline-block;font:500 .95rem/1 var(--sans);padding:.95rem 1.5rem;border:1.5px solid var(--green);background:var(--green);color:var(--cream);text-decoration:none;border-radius:2px;transition:background .2s,color .2s,border-color .2s}
-.btn:hover{background:var(--terra-ink);border-color:var(--terra-ink);color:#fff}
-.btn.alt{background:transparent;color:var(--green)}
-.btn.alt:hover{background:var(--green);color:var(--cream);border-color:var(--green)}
+a{color:var(--amber);text-underline-offset:.2em}a:hover{color:var(--mint)}
+:focus-visible{outline:3px solid var(--mint);outline-offset:3px;border-radius:4px}
+.skip{position:absolute;left:-999px;top:0;background:var(--amber);color:#111;padding:.7rem 1rem;z-index:100}.skip:focus{left:0}
+h1,h2,h3{font-family:var(--display);color:#fff;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0}
+h2{font-size:clamp(2.2rem,5vw,3.4rem);margin-bottom:2rem}
+h2::after{content:"";display:block;width:4rem;height:4px;border-radius:4px;margin-top:1rem;background:linear-gradient(90deg,var(--amber),var(--mint))}
+h3{font-size:1.25rem;margin-bottom:.4rem}
+p{margin:0 0 1.1em;max-width:62ch}ul{margin:0;padding:0;list-style:none}
+.meta{font:400 .92rem/1.55 var(--display);color:var(--muted)}
+.lead{font-size:1.3rem;line-height:1.6}
+main{margin:0}
+section{padding:clamp(5rem,9vw,8rem) clamp(1.2rem,6vw,5rem);border-top:1px solid var(--line)}
+section:first-of-type{border-top:0}
+.wrap{max-width:46rem}.wide,section>.wrap{margin-inline:auto;max-width:62rem}
+.topbar{display:flex;position:fixed;top:.8rem;left:.8rem;right:.8rem;max-width:62rem;margin:0 auto;height:3.2rem;align-items:center;justify-content:space-between;padding:0 .5rem 0 1.3rem;background:rgba(12,17,34,.62);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--line);border-radius:3rem;z-index:40;font:600 1rem var(--display);color:#fff}
+.topbar button{font:600 .9rem var(--display);background:var(--amber);color:#1a1200;border:0;padding:.55rem 1.1rem;border-radius:2rem;cursor:pointer}
+.rail{position:fixed;inset:0;background:rgba(7,10,22,.95);backdrop-filter:blur(18px);z-index:35;display:flex;flex-direction:column;justify-content:center;padding:5rem clamp(1.4rem,8vw,6rem);opacity:0;visibility:hidden;transform:scale(1.03);transition:opacity .3s,transform .3s,visibility .3s;overflow:auto}
+.rail.open{opacity:1;visibility:visible;transform:none}
+.rail a{text-decoration:none}
+.brand{font:600 1rem var(--display);color:var(--muted);margin-bottom:1.2rem}.brand small{display:block;font-weight:400;font-size:.9rem}
+.nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:.1rem 2rem;max-width:58rem}
+.nav a{font:600 clamp(1.4rem,3.2vw,2.2rem)/1.3 var(--display);color:#fff;padding:.3rem 0;opacity:.7;transition:opacity .2s,color .2s}
+.nav a:hover,.nav a[aria-current="true"]{opacity:1;color:var(--amber)}
+.rail-foot{margin-top:2rem;font:.9rem var(--display);color:var(--muted)}
+.btn{display:inline-block;font:600 .95rem/1 var(--display);padding:.95rem 1.5rem;border:1px solid var(--amber);background:var(--amber);color:#1a1200;text-decoration:none;border-radius:3rem;cursor:pointer;transition:transform .15s,background .2s,color .2s}
+.btn:hover{background:var(--mint);border-color:var(--mint);color:#06211b;transform:translateY(-2px)}
+.btn.alt{background:transparent;color:#fff;border-color:var(--line)}.btn.alt:hover{background:var(--mint);color:#06211b}
 .actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
-
-/* ---------- Home ---------- */
-#home{min-height:100vh;display:flex;align-items:center;background:var(--cream)}
-.hero{display:grid;grid-template-columns:1fr minmax(13rem,19rem);gap:clamp(2rem,5vw,4.5rem);align-items:end;max-width:62rem}
-.hero h1{font-size:clamp(3rem,7.4vw,5.6rem);font-weight:500;line-height:1;letter-spacing:-.025em}
-.hero h1 span{display:block;overflow:hidden;padding-bottom:.08em}
-.hero h1 span i{display:block;font-style:normal}
-.hero .rule{height:3px;background:var(--terra);width:5rem;margin:1.8rem 0 1.4rem;transform-origin:left}
-.hero .role{font-size:1.45rem;line-height:1.4;max-width:30ch;color:var(--ink)}
-.portrait{aspect-ratio:4/5;background:var(--cream-2);border:1px solid var(--line);display:grid;place-items:center;text-align:center;padding:1.2rem;position:relative;overflow:hidden}
-.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.portrait::before{content:"";position:absolute;inset:.7rem;border:1px solid var(--terra);pointer-events:none;opacity:.7}
-.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:1.2rem 2rem;margin-top:3rem;padding-top:1.4rem;border-top:1px solid var(--line);max-width:62rem}
-.glance dt{font:400 .85rem var(--sans);color:var(--muted)}
-.glance dd{margin:.15rem 0 0;font-size:1.2rem;color:var(--green);font-weight:500}
-@media(max-width:700px){.hero{grid-template-columns:1fr}.portrait{max-width:15rem;order:-1}#home{min-height:auto}}
+#home{position:relative;min-height:100vh;display:flex;align-items:center;overflow:hidden;padding-top:6rem}
+#globe{position:absolute;inset:0;width:100%;height:100%;z-index:0}
+#home>div{position:relative;z-index:1;width:100%;max-width:70rem;margin:0 auto}
+.hero{display:grid;grid-template-columns:1.25fr minmax(14rem,20rem);gap:clamp(2rem,5vw,4rem);align-items:center}
+.hero h1{font-size:clamp(3.2rem,9vw,6.6rem);line-height:.95;letter-spacing:-.035em}
+.hero h1 span{display:block;overflow:hidden;padding-bottom:.08em}.hero h1 span i{display:block;font-style:normal}
+.hero h1 span:nth-child(3) i{color:var(--amber)}
+.hero .rule{height:4px;width:5rem;border-radius:4px;background:linear-gradient(90deg,var(--amber),var(--mint));margin:1.8rem 0 1.4rem;transform-origin:left}
+.hero .role{font:500 clamp(1.25rem,2.4vw,1.6rem)/1.4 var(--display);max-width:28ch;color:#fff}
+.portrait{margin:0;aspect-ratio:4/5;border-radius:1.5rem;overflow:hidden;border:1px solid var(--line);box-shadow:0 40px 80px -30px rgba(0,0,0,.85),0 0 0 10px rgba(255,255,255,.04);position:relative;transition:transform .18s ease;will-change:transform}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.glance{display:grid;grid-template-columns:repeat(auto-fit,minmax(8.5rem,1fr));gap:.8rem;margin:3rem 0 0}
+.glance>div{background:var(--glass);border:1px solid var(--line);border-radius:1rem;padding:.9rem 1.1rem;transition:transform .18s ease}
+.glance dt{font:400 .8rem var(--display);color:var(--muted)}.glance dd{margin:.2rem 0 0;font:600 1.05rem/1.3 var(--display);color:#fff}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.portrait{max-width:15rem;order:-1}#home{min-height:auto}#globe{opacity:.6}}
 @keyframes rise{from{transform:translateY(105%)}to{transform:none}}
 @keyframes draw{from{transform:scaleX(0)}to{transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
-.hero h1 span i{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}
-.hero h1 span:nth-child(2) i{animation-delay:.12s}
-.hero h1 span:nth-child(3) i{animation-delay:.24s}
-.hero .rule{animation:draw .8s .7s cubic-bezier(.2,.7,.2,1) both}
-.hero .role,.hero .actions,.portrait,.glance{animation:fade .9s .9s both}
-
-/* ---------- Content components ---------- */
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(16rem,1fr));gap:2rem 3rem}
-.entry{padding:1.5rem 0;border-top:1px solid var(--line)}
-.entry:first-child{border-top:0;padding-top:0}
-.entry p{margin-bottom:.5em;color:var(--ink)}
-.entry a.more{font:500 .92rem var(--sans)}
-.tag{display:inline-block;font:500 .78rem/1 var(--sans);padding:.38rem .6rem;border:1px solid var(--green);color:var(--green);border-radius:2px;margin-bottom:.7rem}
-.tag.ongoing{background:var(--green);color:var(--cream)}
-.tag.draft{border-color:var(--terra-ink);color:var(--terra-ink)}
-.tag.early{border-style:dashed}
-.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:2.5rem}
-.chips li{font:500 .9rem var(--sans);background:var(--paper);border:1px solid var(--line);padding:.5rem .85rem;border-radius:2rem}
-.note{background:var(--paper);border-left:3px solid var(--terra);padding:1rem 1.2rem;font:.95rem/1.6 var(--sans);color:var(--muted);margin:0 0 2.5rem;max-width:var(--max)}
-table.facts{border-collapse:collapse;width:100%;max-width:var(--max);font-size:1.05rem}
-.facts th,.facts td{text-align:left;padding:.95rem 1rem .95rem 0;border-top:1px solid var(--line);vertical-align:top}
-.facts th{font:500 .92rem var(--sans);color:var(--muted);width:11rem}
-.facts tr:last-child th,.facts tr:last-child td{border-bottom:1px solid var(--line)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:1.2rem}
-.tile{aspect-ratio:4/3;background:repeating-linear-gradient(135deg,var(--cream-2) 0 12px,var(--paper) 12px 24px);border:1px solid var(--line);display:flex;align-items:flex-end;padding:.9rem;position:relative;overflow:hidden;margin:0}
-.tile:nth-child(3n+2){aspect-ratio:3/4}
-.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.tile figcaption{position:relative;font:.85rem/1.4 var(--sans);background:rgba(251,248,241,.94);padding:.45rem .6rem}
-.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2.2rem 3rem}
-.skills li{padding:.8rem 0;border-top:1px solid var(--line)}
-.skills strong{display:block;font-weight:600;color:var(--green)}
-.skills span{font:.92rem/1.5 var(--sans);color:var(--muted)}
-.docs li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem 1.5rem;padding:1.1rem 0;border-top:1px solid var(--line);max-width:var(--max)}
-.docs li:last-child{border-bottom:1px solid var(--line)}
-.docs b{font-weight:500;display:block}
-.links li{padding:.85rem 0;border-top:1px solid var(--line);display:flex;gap:1.5rem;max-width:var(--max)}
-.links li span{font:.9rem var(--sans);color:var(--muted);min-width:8rem}
-footer{padding:2.5rem clamp(1.4rem,5vw,4.5rem);background:var(--green);color:#c9d3cc;font:.88rem/1.6 var(--sans)}
-footer p{max-width:none;margin:0}
-
-/* ---------- Placeholder markers (switch off in the script) ---------- */
-body.draft .ph{background:rgba(201,107,59,.16);outline:1px dashed var(--terra);outline-offset:2px}
-.draftbar{display:none;background:var(--terra-ink);color:#fff;font:.85rem/1.5 var(--sans);padding:.6rem 1.2rem}
-body.draft .draftbar{display:block}
-.draftbar{margin-left:var(--rail)}
-@media(max-width:1000px){.draftbar{margin:3.6rem 0 -3.6rem}}
-
-@media(prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
-}
-@media print{.rail,.topbar,.draftbar{display:none}main{margin:0}section{padding:1.5rem 0}}
+.hero h1 span i{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}.hero h1 span:nth-child(2) i{animation-delay:.12s}.hero h1 span:nth-child(3) i{animation-delay:.24s}
+.hero .rule{animation:draw .8s .7s cubic-bezier(.2,.7,.2,1) both}.hero .role,.hero .actions,.portrait,.glance{animation:fade .9s .9s both}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(17rem,1fr));gap:0 1.2rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(16rem,1fr));gap:1rem}
+.entry,.card{background:var(--glass);border:1px solid var(--line);border-radius:1.1rem;padding:1.3rem 1.5rem;margin-bottom:1rem;backdrop-filter:blur(8px);transition:transform .18s ease,border-color .2s,box-shadow .2s;will-change:transform}
+.cards .card{margin:0}
+.entry:hover,.card:hover{border-color:rgba(246,185,92,.5);box-shadow:0 24px 50px -24px rgba(0,0,0,.8)}
+.entry p,.card p{margin-bottom:.5em}.entry a.more{font:600 .92rem var(--display)}
+.tag{display:inline-block;font:600 .75rem/1 var(--display);padding:.4rem .7rem;border:1px solid var(--mint);color:var(--mint);border-radius:2rem;margin-bottom:.8rem}
+.tag.ongoing{background:var(--mint);color:#06211b}.tag.draft{border-color:var(--amber);color:var(--amber)}.tag.early{border-style:dashed}
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:2rem}.chips li{font:500 .9rem var(--display);border:1px solid var(--line);background:var(--glass);padding:.5rem .9rem;border-radius:2rem}
+.note{border-left:3px solid var(--amber);background:var(--glass);padding:1rem 1.2rem;font:.95rem/1.6 var(--display);color:var(--muted);margin:0 0 2rem;max-width:46rem;border-radius:0 .8rem .8rem 0}
+table.facts{border-collapse:collapse;width:100%;max-width:46rem}.facts th,.facts td{text-align:left;padding:1rem 1rem 1rem 0;border-top:1px solid var(--line);vertical-align:top}
+.facts th{font:600 .9rem var(--display);color:var(--muted);width:11rem}.facts tr:last-child th,.facts tr:last-child td{border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(14rem,1fr));gap:1rem}.tile{aspect-ratio:4/3;border:1px solid var(--line);border-radius:1rem;background:var(--glass);margin:0;position:relative;overflow:hidden;display:flex;align-items:flex-end;padding:.9rem}.tile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem}
+.skills li{background:var(--glass);border:1px solid var(--line);border-radius:1rem;padding:1.1rem 1.2rem;transition:transform .18s ease}
+.skills strong{display:block;font:600 1.05rem var(--display);color:#fff}.skills span{font:.92rem/1.5 var(--display);color:var(--muted)}
+.docs li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.6rem 1.5rem;border:1px solid var(--line);border-radius:1rem;background:var(--glass);padding:1.1rem 1.3rem;margin-bottom:.8rem;max-width:46rem}.docs b{font:600 1rem var(--display);display:block;color:#fff}
+.links li{display:flex;gap:1.5rem;padding:.9rem 0;border-top:1px solid var(--line)}.links li span{font:.9rem var(--display);color:var(--muted);min-width:8rem}
+dialog{background:#0f1530;color:var(--ink);border:1px solid var(--line);border-radius:1.2rem;padding:1.6rem 1.8rem;max-width:42rem;width:calc(100% - 2rem);max-height:85vh;overflow:auto}dialog::backdrop{background:rgba(3,5,12,.75);backdrop-filter:blur(4px)}
+dialog .btn{margin-bottom:1rem}
+footer{padding:2.5rem clamp(1.2rem,6vw,5rem);color:var(--muted);font:.88rem/1.6 var(--display);border-top:1px solid var(--line)}footer p{max-width:none;margin:0}
+.draftbar{display:none;background:var(--amber);color:#1a1200;font:.85rem/1.5 var(--display);padding:.5rem 1rem;text-align:center;position:relative;z-index:50}body.draft .draftbar{display:block}
+body.draft .ph{outline:1px dashed var(--amber);background:rgba(246,185,92,.16)}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media print{.topbar,.rail,.draftbar,#globe{display:none}body{background:#fff;color:#000}}
 </style>
 </head>
 <body>
@@ -174,10 +122,13 @@ body.draft .draftbar{display:block}
       <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#journalism">Journalism</a>
+      <a href="#writing" hidden>Stories and writing</a>
       <a href="#research">Research</a>
       <a href="#academic">Academic profile</a>
       <a href="#leadership">Leadership and activities</a>
-      <a href="#photography">Photography</a>
+      <a href="#community" hidden>Community work</a>
+      <a href="#awards" hidden>Awards</a>
+      <a href="#photography" hidden>Photography</a>
       <a href="#skills">Skills</a>
       <a href="#documents">CV and documents</a>
       <a href="#contact">Contact</a>
@@ -192,6 +143,7 @@ body.draft .draftbar{display:block}
 
 <!-- HOME -->
 <section id="home" aria-labelledby="h-home">
+  <canvas id="globe" aria-hidden="true"></canvas>
   <div>
     <div class="hero">
       <div>
@@ -234,18 +186,18 @@ body.draft .draftbar{display:block}
     <h2 id="h-journalism">Journalism portfolio</h2>
     <div class="two" style="margin-bottom:3rem">
       <div class="entry">
-        <h3>Jaijaidin</h3>
-        <p class="meta">Role: Reporter<br>Period: 2025</p>
-        <p><span class="ph">[Add two sentences on your responsibilities and the beats you covered.]</span></p>
+        <h3>Daily Jaijaidin</h3>
+        <p class="meta">Role: Campus Correspondent<br>Period: 2025 to present</p>
+        <p>Also a Feature and Content Writer for Daily Jaijaidin, Kalerkantho and Rupali Bangladesh.</p>
       </div>
       <div class="entry">
-        <h3>Campus reporting, Jagannath University</h3>
-        <p class="meta">Role: Campus Correspondent, Jagannath University Journalists’ Association<br>Duration: 2.5 years</p>
-        <p>Reporting from the Jagannath University campus, with experience in campus journalism and media communication.</p>
+        <h3>Earlier reporting</h3>
+        <p class="meta">Former Reporter: Daily Janobani, Varsity Voice and Business Bangladesh</p>
+        <p>Campus reporting at Jagannath University over about 2.5 years.</p>
       </div>
     </div>
     <h3 style="margin-bottom:1rem">Published news reports</h3>
-    <p class="meta" style="margin-bottom:1rem">Selected video reports and posts, linked to where they were published on Facebook. <span class="ph">[Replace each “Report” label with the headline, outlet and date.]</span></p>
+    <p class="meta" style="margin-bottom:1rem">Selected video reports and posts, linked to where they were published on Facebook.</p>
     <ul class="links" style="max-width:none">
       <li><span>Report 1</span><a href="https://www.facebook.com/reel/633553369815062/" rel="noopener">Watch or read on Facebook</a></li>
       <li><span>Report 2</span><a href="https://www.facebook.com/share/v/1CzKEC5azv/" rel="noopener">Watch or read on Facebook</a></li>
@@ -263,6 +215,8 @@ body.draft .draftbar{display:block}
     </ul>
   </div>
 </section>
+
+<section id="writing" hidden aria-labelledby="h-writing"><div class="wide"><h2 id="h-writing">Stories and writing</h2><p class="lead wrap" style="margin:0 0 2rem">Stories, features and other writing, in Bengali and English.</p><div class="cards"></div></div></section>
 
 <!-- RESEARCH -->
 <section id="research" aria-labelledby="h-research">
@@ -295,12 +249,6 @@ body.draft .draftbar{display:block}
       <p>A comparative, secondary-data study of how Bangladesh, India, Thailand and Malaysia have responded to the crisis.</p>
     </div>
     <div class="entry">
-      <span class="tag">Working paper, not peer reviewed</span>
-      <h3>Social movements working paper</h3>
-      <p><span class="ph">[Add the exact title and one sentence on the argument.]</span></p>
-      <a class="more ph" href="#" data-placeholder-link>View on ResearchGate</a>
-    </div>
-    <div class="entry">
       <span class="tag">Unpublished coursework</span>
       <h3>Is Patriarchy the Root Cause of Women's Oppression? A Critical Evaluation of Radical Feminism</h3>
       <p class="meta">Term paper for Women, Politics and Development, submitted August 2026 and shared as a technical report on ResearchGate. Not peer reviewed.</p>
@@ -320,7 +268,9 @@ body.draft .draftbar{display:block}
         <tr><th scope="row">Institution</th><td>Jagannath University, Dhaka, Bangladesh</td></tr>
         <tr><th scope="row">CGPA</th><td>3.20 out of 4.00</td></tr>
         <tr><th scope="row">English proficiency</th><td>IELTS 7.5</td></tr>
-        <tr><th scope="row">Expected graduation</th><td>2027</td></tr>
+        <tr><th scope="row">Expected graduation</th><td>2027 (currently 4th year, 2nd semester)</td></tr>
+        <tr><th scope="row">Earlier education</th><td>HSC 2022, GPA 5.00, Mosharrof Hossain Khan Chowdhury University College (Cumilla Board)<br>SSC 2020, GPA 4.56, Chowbbash Jahanara High School, Brahmanpara (Cumilla Board)</td></tr>
+        <tr><th scope="row">Training</th><td>Three-month journalism training, Institute of Public Affairs (IPA)</td></tr>
         <tr><th scope="row">Areas of study</th><td>International relations theory, comparative politics, South Asian politics and history, social movement theory, gender and politics</td></tr>
         <tr><th scope="row">Next step</th><td>Fully funded master's in Political Science or International Relations</td></tr>
       </tbody>
@@ -333,17 +283,23 @@ body.draft .draftbar{display:block}
   <div class="wide">
     <h2 id="h-leadership">Leadership and activities</h2>
     <div class="two">
-      <div class="entry"><h3>Jagannath University Journalists’ Association</h3><p class="meta">Roles: Campus Correspondent, Executive Member, Former Convenor Member<br>Period: <span class="ph">[add]</span></p><p>Experience in campus journalism, media communication, leadership and organizational activities.</p></div>
-      <div class="entry"><h3>Bangladesh National Cadet Corps (BNCC)</h3><p class="meta">Role: Cadet<br>Period: <span class="ph">[add]</span></p></div>
-      <div class="entry"><h3>Jagannath University Ranger Group</h3><p class="meta">Role: <span class="ph">[add]</span> Period: <span class="ph">[add]</span></p></div>
-      <div class="entry"><h3>Debating Forum</h3><p class="meta">Role: Member<br>Period: <span class="ph">[add]</span></p></div>
-      <div class="entry"><h3>Photography Society</h3><p class="meta">Role: Member<br>Period: <span class="ph">[add]</span></p></div>
+      <div class="entry"><h3>Jagannath University Journalists’ Association</h3><p class="meta">Executive Member No. 1<br>Former Member, Convener Committee</p><p>Experience in campus journalism, media communication, leadership and organizational activities.</p></div>
+      <div class="entry"><h3>Jagannath University Feature Column and Content Writers</h3><p class="meta">Finance Secretary<br>Former Executive Member</p></div>
+      <div class="entry"><h3>Brahmanbaria Student Association, Jagannath University</h3><p class="meta">Office Affairs and Publicity Secretary</p></div>
+      <div class="entry"><h3>Bangladesh National Cadet Corps (BNCC)</h3><p class="meta">Role: Cadet</p></div>
+      <div class="entry"><h3>Debating Forum</h3><p class="meta">Role: Member</p></div>
+      <div class="entry"><h3>Photography Society</h3><p class="meta">Role: Member</p></div>
+      <div class="entry"><h3>Jagannath University Ranger Group</h3></div>
     </div>
   </div>
 </section>
 
+<section id="community" hidden aria-labelledby="h-community"><div class="wide"><h2 id="h-community">Community and humanitarian work</h2><p class="lead wrap" style="margin:0 0 2rem">Service, volunteering and social organisation work.</p><div class="cards"></div></div></section>
+
+<section id="awards" hidden aria-labelledby="h-awards"><div class="wide"><h2 id="h-awards">Awards and recognition</h2><p class="lead wrap" style="margin:0 0 2rem">Prizes and recognition received.</p><div class="cards"></div></div></section>
+
 <!-- PHOTOGRAPHY -->
-<section id="photography" aria-labelledby="h-photography">
+<section id="photography" hidden aria-labelledby="h-photography">
   <div class="wide">
     <h2 id="h-photography">Photography</h2>
     <p class="lead wrap">Documentary photography, human-interest stories and campus life, approached as visual storytelling.</p>
@@ -370,7 +326,7 @@ body.draft .draftbar{display:block}
       <li><strong>Political analysis</strong><span>Bangladeshi and South Asian politics, foreign policy, social movements</span></li>
       <li><strong>Academic writing</strong><span>Papers, literature reviews and structured arguments in English</span></li>
       <li><strong>Photography</strong><span>Documentary and human-interest storytelling</span></li>
-      <li><strong>Communication</strong><span>Written and spoken in Bengali and English; debating experience</span></li>
+      <li><strong>Communication</strong><span>Bengali (native), English (fluent), Hindi (conversational); debating experience</span></li>
     </ul>
   </div>
 </section>
@@ -379,13 +335,9 @@ body.draft .draftbar{display:block}
 <section id="documents" aria-labelledby="h-documents">
   <div class="wide">
     <h2 id="h-documents">CV and documents</h2>
-    <p>Upload each file to the assets folder of your repository, then keep or edit the paths below.</p>
     <ul class="docs">
-      <li><div><b>Curriculum vitae</b><span class="meta">PDF</span></div><a class="btn ph" href="assets/Mijan-Uddin-Masud-CV.pdf" download>Download CV</a></li>
-      <li><div><b>Academic transcript</b><span class="meta">PDF</span></div><a class="btn alt ph" href="assets/Transcript.pdf" download>Download</a></li>
-      <li><div><b>IELTS result</b><span class="meta">PDF</span></div><a class="btn alt ph" href="assets/IELTS-Result.pdf" download>Download</a></li>
-      <li><div><b>Writing sample</b><span class="meta">PDF</span></div><a class="btn alt ph" href="assets/Writing-Sample.pdf" download>Download</a></li>
-    </ul>
+      <li><div><b>Curriculum vitae</b><span class="meta">PDF</span></div><a class="btn" href="Mijan-Uddin-Masud-CV.pdf" download>Download CV</a></li>
+      </ul>
   </div>
 </section>
 
@@ -414,10 +366,11 @@ body.draft .draftbar{display:block}
   <p>&copy; <span id="yr">2026</span> Mijan Uddin Masud. Jagannath University, Dhaka, Bangladesh.</p>
 </footer>
 
+<dialog id="reader"><button class="btn alt" id="readerClose" type="button">Close</button><h3 id="readerTitle"></h3><div id="readerBody"></div></dialog>
 <script>
 (() => {
   // Set to false before publishing to remove placeholder highlights and the draft banner.
-  const SHOW_PLACEHOLDERS = true;
+  const SHOW_PLACEHOLDERS = false;
 
   document.body.classList.toggle('draft', SHOW_PLACEHOLDERS);
   document.getElementById('yr').textContent = new Date().getFullYear();
@@ -453,6 +406,58 @@ body.draft .draftbar{display:block}
     try { await navigator.clipboard.writeText(addr); msg.textContent = 'Email address copied.'; }
     catch { msg.textContent = 'Copy failed. Please select the address and copy it manually.'; }
   });
+})();
+</script>
+
+<script>
+/* ---- Content lists: add items here. Empty lists keep their section hidden. ----
+   WRITINGS:  {title:'', type:'Story', date:'2026', excerpt:'', text:'Paragraph one.\n\nParagraph two.', url:''}
+   AWARDS:    {title:'', issuer:'', year:'', note:''}
+   COMMUNITY: {title:'', org:'', role:'', period:'', note:''}            */
+const WRITINGS=[];
+const AWARDS=[];
+const COMMUNITY=[];
+(()=>{
+  const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+  const reveal=(id,items,build)=>{if(!items.length)return;const s=document.getElementById(id);s.hidden=false;const n=document.querySelector('.nav a[href="#'+id+'"]');if(n)n.hidden=false;const box=s.querySelector('.cards');items.forEach(i=>box.appendChild(build(i)))};
+  const rd=document.getElementById('reader');
+  document.getElementById('readerClose').onclick=()=>rd.close();
+  rd.addEventListener('click',e=>{if(e.target===rd)rd.close()});
+  reveal('writing',WRITINGS,w=>{const c=el('article','card');c.appendChild(el('span','tag',w.type||'Writing'));c.appendChild(el('h3',0,w.title));if(w.date)c.appendChild(el('p','meta',w.date));if(w.excerpt)c.appendChild(el('p',0,w.excerpt));
+    if(w.text){const b=el('button','btn alt','Read');b.type='button';b.onclick=()=>{document.getElementById('readerTitle').textContent=w.title;const body=document.getElementById('readerBody');body.textContent='';w.text.split(/\n\n+/).forEach(p=>body.appendChild(el('p',0,p)));rd.showModal()};c.appendChild(b)}
+    else if(w.url){const a=el('a','btn alt','Open');a.href=w.url;a.rel='noopener';c.appendChild(a)}return c});
+  reveal('awards',AWARDS,a=>{const c=el('article','card');c.appendChild(el('h3',0,a.title));c.appendChild(el('p','meta',[a.issuer,a.year].filter(Boolean).join(', ')));if(a.note)c.appendChild(el('p',0,a.note));return c});
+  reveal('community',COMMUNITY,k=>{const c=el('article','card');c.appendChild(el('h3',0,k.title));c.appendChild(el('p','meta',[k.org,k.role,k.period].filter(Boolean).join(', ')));if(k.note)c.appendChild(el('p',0,k.note));return c});
+
+  /* 3D tilt on cards */
+  if(!RM&&matchMedia('(hover:hover)').matches){
+    document.querySelectorAll('.entry,.card,.glance>div,.skills li,.portrait').forEach(n=>{
+      n.addEventListener('pointermove',e=>{const r=n.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;n.style.transform='perspective(900px) rotateX('+(-y*8)+'deg) rotateY('+(x*10)+'deg) translateZ(6px)'});
+      n.addEventListener('pointerleave',()=>{n.style.transform=''});
+    });
+  }
+
+  /* 3D globe (canvas, no libraries) */
+  const cv=document.getElementById('globe');if(!cv)return;
+  const cx=cv.getContext('2d'),N=380,pts=[],edges=[];
+  for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),t=Math.PI*(1+Math.sqrt(5))*i;pts.push([Math.cos(t)*r,y,Math.sin(t)*r])}
+  for(let i=0;i<N;i++)for(let j=i+1;j<N;j++){const a=pts[i],b=pts[j];if((a[0]-b[0])**2+(a[1]-b[1])**2+(a[2]-b[2])**2<.045)edges.push([i,j])}
+  let W,H,R,cX,cY,ry=0,rx=.35,mx=0,my=0,tx=0,ty=0,vis=true;
+  const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);R=Math.min(W,H)*(W>820?.46:.4);cX=W>820?W*.7:W*.5;cY=H*(W>820?.5:.3);if(RM)draw()};
+  function draw(){
+    cx.clearRect(0,0,W,H);
+    const ca=Math.cos(ry+tx),sa=Math.sin(ry+tx),cb=Math.cos(rx+ty),sb=Math.sin(rx+ty),P=new Array(N);
+    for(let i=0;i<N;i++){const p=pts[i],x=p[0]*ca+p[2]*sa,z0=-p[0]*sa+p[2]*ca,y=p[1]*cb-z0*sb,z=p[1]*sb+z0*cb;P[i]=[cX+x*R,cY+y*R,z]}
+    cx.lineWidth=.7;
+    for(const e of edges){const a=P[e[0]],b=P[e[1]],z=(a[2]+b[2])/2;if(z<-.1)continue;cx.strokeStyle='rgba(126,224,200,'+(.05+.22*z)+')';cx.beginPath();cx.moveTo(a[0],a[1]);cx.lineTo(b[0],b[1]);cx.stroke()}
+    for(let i=0;i<N;i++){const p=P[i],z=p[2];if(z<-.25)continue;const hub=i%37===0;cx.fillStyle=hub?'rgba(246,185,92,'+(.5+.5*z)+')':'rgba(233,236,245,'+(.15+.5*z)+')';cx.beginPath();cx.arc(p[0],p[1],(hub?3.2:1.4)*(.7+.5*z),0,6.283);cx.fill()}
+  }
+  addEventListener('resize',size);size();
+  if(RM){draw();return}
+  addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*.8;my=(e.clientY/innerHeight-.5)*.4});
+  new IntersectionObserver(en=>{vis=en[0].isIntersecting}).observe(document.getElementById('home'));
+  (function loop(){if(vis&&!document.hidden){ry+=.0025;tx+=(mx-tx)*.04;ty+=(my-ty)*.04;draw()}requestAnimationFrame(loop)})();
 })();
 </script>
 </body>
