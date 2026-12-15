@@ -142,6 +142,27 @@ main section:not(#home)>.wrap,main section:not(#home)>.wide{position:relative;z-
 h2.spin{opacity:0;transform:perspective(800px) rotateX(-80deg) translateY(30px);transform-origin:bottom;transition:opacity 1s,transform 1.1s cubic-bezier(.2,.7,.2,1)}
 h2.spin.in{opacity:1;transform:none}
 @media print{.wave{display:none}h2.spin{opacity:1;transform:none}}
+
+/* ---- CV tabs and contact cards ---- */
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:0 0 1.6rem}
+.tabs button{font:600 .95rem var(--display);color:var(--muted);background:var(--glass);border:1px solid var(--line);border-radius:999px;padding:.65rem 1.2rem;cursor:pointer;transition:color .15s,background .15s,border-color .15s}
+.tabs button:hover{color:#fff}
+.tabs button[aria-selected="true"]{color:#0a1024;background:var(--amber);border-color:var(--amber)}
+.tabs button:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+.tabpanel[hidden]{display:none}
+.docrow{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.8rem 1.5rem;border:1px solid var(--line);border-top-color:rgba(224,190,112,.55);border-radius:1rem;background:linear-gradient(150deg,rgba(255,255,255,.1),rgba(255,255,255,.025));box-shadow:0 1px 0 #2a3768,0 6px 0 #141d40,0 22px 36px -14px rgba(0,0,0,.8);padding:1.1rem 1.3rem;margin-bottom:1rem;max-width:46rem}
+.docrow b{font:600 1rem var(--display);display:block;color:#fff}
+.docrow .actions{display:flex;flex-wrap:wrap;gap:.6rem}
+.pdfview{display:block;width:100%;max-width:46rem;height:min(75vh,56rem);border:1px solid var(--line);border-radius:1rem;background:#fff}
+.pdfview .emptynote{color:#333;border:0}
+@media(max-width:700px){.pdfview{display:none}}
+.emptynote{max-width:46rem;border:1px dashed var(--line);border-radius:1rem;padding:1.2rem 1.3rem;font:.95rem/1.6 var(--display);color:var(--muted)}
+.cgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(19rem,1fr));gap:1rem;margin:0 0 2.5rem;max-width:56rem}
+.ccard{border:1px solid var(--line);border-top-color:rgba(224,190,112,.55);border-radius:1rem;background:linear-gradient(150deg,rgba(255,255,255,.1),rgba(255,255,255,.025));box-shadow:0 1px 0 #2a3768,0 6px 0 #141d40,0 22px 36px -14px rgba(0,0,0,.8);padding:1.1rem 1.2rem;display:flex;flex-direction:column;gap:.35rem}
+.ccard .k{font:600 .8rem var(--display);letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ccard .v{font:600 1.02rem var(--display);color:#fff;overflow-wrap:anywhere}
+.ccard .actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.6rem}
+.ccard .btn{padding:.5rem 1rem;font-size:.9rem}
 </style>
 </head>
 <body>
@@ -381,9 +402,27 @@ h2.spin.in{opacity:1;transform:none}
 <section id="documents" aria-labelledby="h-documents">
   <div class="wide">
     <h2 id="h-documents">CV and documents</h2>
-    <ul class="docs">
-      <li><div><b>Curriculum vitae</b><span class="meta">PDF</span></div><a class="btn" href="Mijan-Uddin-Masud-CV.pdf" download>Download CV</a></li>
-      </ul>
+    <div class="tabs" role="tablist" aria-label="CV and documents">
+      <button type="button" role="tab" id="tab-acad" aria-controls="panel-acad" aria-selected="true">Academic CV</button>
+      <button type="button" role="tab" id="tab-jour" aria-controls="panel-jour" aria-selected="false" tabindex="-1">Journalism CV</button>
+      <button type="button" role="tab" id="tab-rc" aria-controls="panel-rc" aria-selected="false" tabindex="-1">Red Crescent Document</button>
+      <button type="button" role="tab" id="tab-cert" aria-controls="panel-cert" aria-selected="false" tabindex="-1">Participation Certificates</button>
+    </div>
+
+    <div class="tabpanel" role="tabpanel" id="panel-acad" aria-labelledby="tab-acad">
+      <div class="docrow"><div><b>Academic CV</b><span class="meta">PDF</span></div>
+        <div class="actions"><a class="btn" href="Mijan-Uddin-Masud-CVacademic.pdf" download>Download</a><a class="btn alt" href="Mijan-Uddin-Masud-CVacademic.pdf" target="_blank" rel="noopener">Open</a></div></div>
+      <object class="pdfview" data="Mijan-Uddin-Masud-CVacademic.pdf#view=FitH" type="application/pdf" aria-label="Academic CV preview"><p class="emptynote">Preview is not available in this browser. Use Open or Download.</p></object>
+    </div>
+
+    <div class="tabpanel" role="tabpanel" id="panel-jour" aria-labelledby="tab-jour" hidden>
+      <div class="docrow"><div><b>Journalism CV</b><span class="meta">PDF</span></div>
+        <div class="actions"><a class="btn" href="Mijan-Uddin-Masud-CVjournalism.pdf" download>Download</a><a class="btn alt" href="Mijan-Uddin-Masud-CVjournalism.pdf" target="_blank" rel="noopener">Open</a></div></div>
+      <object class="pdfview" data="Mijan-Uddin-Masud-CVjournalism.pdf#view=FitH" type="application/pdf" aria-label="Journalism CV preview"><p class="emptynote">Preview is not available in this browser. Use Open or Download.</p></object>
+    </div>
+
+    <div class="tabpanel" role="tabpanel" id="panel-rc" aria-labelledby="tab-rc" hidden></div>
+    <div class="tabpanel" role="tabpanel" id="panel-cert" aria-labelledby="tab-cert" hidden></div>
   </div>
 </section>
 
@@ -391,10 +430,16 @@ h2.spin.in{opacity:1;transform:none}
 <section id="contact" aria-labelledby="h-contact">
   <div class="wide">
     <h2 id="h-contact">Contact</h2>
-    <p class="lead wrap">For scholarship committees, supervisors, editors and research collaborators, email is the best way to reach me.</p>
-    <div class="actions" style="margin-bottom:2.5rem">
-      <a class="btn" id="emailBtn" href="mailto:b220402016@pol.jnu.ac.bd">b220402016@pol.jnu.ac.bd</a>
-      <button class="btn alt" id="copyBtn" type="button">Copy email address</button>
+    <p class="lead wrap">For scholarship committees, supervisors, editors and research collaborators, email is the best way to reach me. WhatsApp and Telegram are also available.</p>
+    <div class="cgrid">
+      <div class="ccard"><span class="k">Email (university)</span><a class="v" href="mailto:b220402016@pol.jnu.ac.bd">b220402016@pol.jnu.ac.bd</a>
+        <div class="actions"><a class="btn" href="mailto:b220402016@pol.jnu.ac.bd">Send email</a><button class="btn alt" type="button" data-copy="b220402016@pol.jnu.ac.bd">Copy</button></div></div>
+      <div class="ccard"><span class="k">Email (personal)</span><a class="v" href="mailto:mijanuddinmasud2@gmail.com">mijanuddinmasud2@gmail.com</a>
+        <div class="actions"><a class="btn" href="mailto:mijanuddinmasud2@gmail.com">Send email</a><button class="btn alt" type="button" data-copy="mijanuddinmasud2@gmail.com">Copy</button></div></div>
+      <div class="ccard"><span class="k">WhatsApp</span><span class="v">+880 1521-793337</span>
+        <div class="actions"><a class="btn" href="https://wa.me/8801521793337" target="_blank" rel="noopener">Message on WhatsApp</a></div></div>
+      <div class="ccard"><span class="k">Telegram</span><span class="v">+880 1521-793337</span>
+        <div class="actions"><a class="btn" href="https://t.me/+8801521793337" target="_blank" rel="noopener">Message on Telegram</a><button class="btn alt" type="button" data-copy="+8801521793337">Copy number</button></div></div>
     </div>
     <p id="copyMsg" class="meta" role="status" aria-live="polite"></p>
     <ul class="links">
@@ -445,13 +490,6 @@ h2.spin.in{opacity:1;transform:none}
   }, { rootMargin: '-40% 0px -55% 0px' });
   document.querySelectorAll('main section').forEach(s => io.observe(s));
 
-  // Copy email
-  const copyBtn = document.getElementById('copyBtn'), msg = document.getElementById('copyMsg');
-  copyBtn.addEventListener('click', async () => {
-    const addr = document.getElementById('emailBtn').getAttribute('href').replace('mailto:', '');
-    try { await navigator.clipboard.writeText(addr); msg.textContent = 'Email address copied.'; }
-    catch { msg.textContent = 'Copy failed. Please select the address and copy it manually.'; }
-  });
 })();
 </script>
 
@@ -557,6 +595,56 @@ const COMMUNITY=[];
   const ho=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ho.unobserve(e.target)}}));
   document.querySelectorAll('main h2').forEach(h=>{h.classList.add('spin');ho.observe(h)});
   (function loop(ms){waves.forEach(v=>v.on&&draw(v,(ms||0)*.0011));requestAnimationFrame(loop)})();
+})();
+</script>
+<script>
+/* ---- CV and documents tabs ----
+   Add files for the two empty tabs here. Upload each file next to index.html, then add:
+   {title:'', issuer:'', year:'', file:'file-name.pdf'}   (year and issuer are optional)  */
+const RED_CRESCENT_DOCS=[];
+const CERTIFICATES=[];
+(()=>{
+  const tabs=[...document.querySelectorAll('.tabs [role="tab"]')];
+  const show=t=>{tabs.forEach(x=>{const on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on})};
+  tabs.forEach((t,i)=>{
+    t.addEventListener('click',()=>show(t));
+    t.addEventListener('keydown',e=>{
+      let n=null;
+      if(e.key==='ArrowRight')n=tabs[(i+1)%tabs.length];
+      else if(e.key==='ArrowLeft')n=tabs[(i-1+tabs.length)%tabs.length];
+      else if(e.key==='Home')n=tabs[0];
+      else if(e.key==='End')n=tabs[tabs.length-1];
+      if(n){e.preventDefault();show(n);n.focus()}
+    });
+  });
+  const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+  const fill=(id,items,empty)=>{
+    const box=document.getElementById(id);
+    if(!items.length){box.appendChild(el('p','emptynote',empty));return}
+    items.forEach(d=>{
+      const row=el('div','docrow'),info=document.createElement('div');
+      info.appendChild(el('b',0,d.title));
+      const m=[d.issuer,d.year].filter(Boolean).join(' · ');
+      if(m)info.appendChild(el('span','meta',m));
+      row.appendChild(info);
+      if(d.file){
+        const act=el('div','actions');
+        const dl=el('a','btn','Download');dl.href=d.file;dl.setAttribute('download','');act.appendChild(dl);
+        const op=el('a','btn alt','Open');op.href=d.file;op.target='_blank';op.rel='noopener';act.appendChild(op);
+        row.appendChild(act);
+      }
+      box.appendChild(row);
+    });
+  };
+  fill('panel-rc',RED_CRESCENT_DOCS,'The Red Crescent document will be added here soon.');
+  fill('panel-cert',CERTIFICATES,'Participation certificates will be added here soon.');
+
+  // Copy buttons in Contact
+  const msg=document.getElementById('copyMsg');
+  document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{
+    try{await navigator.clipboard.writeText(b.dataset.copy);msg.textContent='Copied: '+b.dataset.copy}
+    catch{msg.textContent='Copy failed. Please select the text and copy it manually.'}
+  }));
 })();
 </script>
 </body>
